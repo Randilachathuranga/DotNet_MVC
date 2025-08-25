@@ -1,0 +1,58 @@
+# .gitignore for ASP.NET Core project
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# NuGet packages
+*.nupkg
+# NuGet restore
+.nuget/
+
+# IIS Express
+/.vs/
+
+# Others
+*.swp
+*.bak
+*.tmp
+*.orig
+
+# Static web assets
+**/staticwebassets/
+**/staticwebassets.build.json
+**/staticwebassets.development.json
+**/staticwebassets.runtime.json
+**/staticwebassets.endpoints.json
+
+# Compressed files
+**/compressed/
+
+# Ref folders
+**/ref/
+**/refint/
+
+# Scoped CSS
+**/scopedcss/
+
+# Publish output
+publish/
